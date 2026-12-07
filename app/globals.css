@@ -230,7 +230,7 @@ a {
 
 .row:hover,
 .row:focus-visible,
-.row:focus-within {
+.row:has(:focus-visible) {
   background: var(--invert-bg);
   color: var(--invert-fg);
   outline: none;
@@ -250,7 +250,7 @@ a {
 }
 
 .row:hover .row-repo,
-.row:focus-within .row-repo {
+.row:has(:focus-visible) .row-repo {
   color: var(--invert-fg);
   opacity: 0.78;
 }

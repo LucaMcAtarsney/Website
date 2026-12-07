@@ -31,7 +31,7 @@ export const projects: Project[] = [
     id: "ngon-client-portal",
     title: "Ngon Client Portal",
     tagline:
-      "A client portal for ngon. The backend is hosted on Render, so it may take a minute to boot.",
+      "A client portal for ngon. (Backend deployed — boot-up time may be required.)",
     year: "2026",
     roles: ["Web App"],
     link: "https://ngon.pentgon.com/login",
@@ -42,7 +42,8 @@ export const projects: Project[] = [
   {
     id: "flywithme",
     title: "FlyWithMe",
-    tagline: "A flight companion app.",
+    tagline:
+      "A flight companion app. (Backend deployed — boot-up time may be required.)",
     year: "2026",
     roles: ["Web App"],
     link: "https://flywithme.pentgon.com",
@@ -63,7 +64,7 @@ export const projects: Project[] = [
     meta: [
       "Best experienced in full screen.",
       "Godot frontend, with a FastAPI and PyTorch backend on Render.",
-      "First load can take up to a minute while the demo server wakes.",
+      "(Backend deployed — boot-up time may be required.)",
     ],
     demo: {
       kind: "iframe",

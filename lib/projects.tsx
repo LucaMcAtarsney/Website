@@ -28,6 +28,18 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: "ngon-client-portal",
+    title: "Ngon Client Portal",
+    tagline:
+      "A client portal for ngon. The backend is hosted on Render, so it may take a minute to boot.",
+    year: "2026",
+    roles: ["Web App"],
+    link: "https://ngon.pentgon.com/login",
+    repo: "https://github.com/LucaMcAtarsney/client-portal",
+    meta: [],
+    demo: { kind: "component" },
+  },
+  {
     id: "flywithme",
     title: "FlyWithMe",
     tagline: "A flight companion app.",
@@ -109,6 +121,7 @@ export const projects: Project[] = [
     meta: [
       "Built in Godot with a Python / FastAPI + SQL backend.",
       "Runs directly in the browser.",
+      "The backend is hosted on Render, so it may take a minute to boot.",
     ],
     demo: { kind: "iframe", src: "/VampireSurvivorsClone/index.html" },
   },

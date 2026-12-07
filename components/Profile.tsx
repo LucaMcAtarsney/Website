@@ -66,17 +66,6 @@ export function Profile() {
             </div>
           </div>
         </div>
-
-        <div className="profile-row">
-          <div className="profile-key">cv</div>
-          <div className="profile-val">
-            <p>
-              <a href="/cv.pdf" target="_blank" rel="noreferrer">
-                download (pdf)
-              </a>
-            </p>
-          </div>
-        </div>
       </div>
     </section>
   );

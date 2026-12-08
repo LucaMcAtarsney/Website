@@ -21,6 +21,8 @@ export type Project = {
   controls?: string;
   /** Optional link to the source repository. */
   repo?: string;
+  /** Optional downloadable PDF (e.g. a write-up or dissertation). */
+  pdf?: string;
   demo: Demo;
   /** Kept reachable by URL but omitted from the home listing. */
   hidden?: boolean;
@@ -61,6 +63,7 @@ export const projects: Project[] = [
     roles: ["Dissertation", "Machine Learning"],
     link: "/projects/alphasantorini",
     repo: "https://github.com/LucaMcAtarsney/AlphaSantorini",
+    pdf: "/dissertation.pdf",
     meta: [
       "Best experienced in full screen.",
       "Godot frontend, with a FastAPI and PyTorch backend on Render.",

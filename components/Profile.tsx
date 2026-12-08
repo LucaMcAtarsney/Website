@@ -49,6 +49,10 @@ export function Profile() {
               ) : (
                 DISSERTATION.title
               )}
+              {" · "}
+              <a href="/dissertation.pdf" target="_blank" rel="noreferrer">
+                download (pdf)
+              </a>
             </p>
             <p className="profile-sub">{DISSERTATION.summary}</p>
           </div>

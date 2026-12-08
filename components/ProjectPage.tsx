@@ -71,6 +71,16 @@ export function ProjectPage({
               source
             </a>
           )}
+          {project.pdf && (
+            <a
+              href={project.pdf}
+              target="_blank"
+              rel="noreferrer"
+              style={{ borderBottom: "1px solid var(--line)" }}
+            >
+              dissertation (pdf)
+            </a>
+          )}
         </div>
       </header>
 
